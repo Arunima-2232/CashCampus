@@ -1,4 +1,4 @@
-# Cash Compass
+# CashCampus
 
 A full-stack expense management application that allows users to securely manage their income and expense records through a simple and responsive interface.
 

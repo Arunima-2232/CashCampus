@@ -49,7 +49,7 @@ public class SecurityConfig {
         CorsConfiguration configuration = new CorsConfiguration();
 
         configuration.setAllowedOriginPatterns(List.of(
-                "*"
+                "https://cash-campus-28fpznsxo-arunima-s-team.vercel.app"
         ));
 
         // Allow common HTTP methods

@@ -245,7 +245,7 @@ export default function ExpenseManager() {
         {
         refreshPage();
         const response = await MAIN_BASE_URL.post(
-          "/add",
+          "/expenseManager/add",
           expense,
           {
             headers: {

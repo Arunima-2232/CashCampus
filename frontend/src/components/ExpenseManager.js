@@ -83,7 +83,7 @@ export default function ExpenseManager() {
     const userRequest={"type":event.target.value}
     setTypeValue(userRequest.type)
     const response = await MAIN_BASE_URL.post(
-          "/byType",
+          "/expenseManager/byType",
           userRequest,
           {
             headers: {
@@ -103,7 +103,7 @@ export default function ExpenseManager() {
         event.preventDefault();
         const userRequest={"date":searchValue}
         const response = await MAIN_BASE_URL.post(
-            "/byDate",
+            "/expenseManager/byDate",
             userRequest,
             {
               headers: {
@@ -133,7 +133,7 @@ export default function ExpenseManager() {
     try{
       const userRequest={"id":uId};
       const response = await MAIN_BASE_URL.post(
-          "/delete",
+          "/expenseManager/delete",
           userRequest,
           {
             headers: {
@@ -187,7 +187,7 @@ export default function ExpenseManager() {
         if(checkValidity())
         {
         const response = await MAIN_BASE_URL.post(
-            "/update",
+            "/expenseManager/update",
             expense,
             {
               headers: {

@@ -40,7 +40,7 @@ export default function ExpenseManager() {
   async function loadExpenses(){
     try{
       const response = await MAIN_BASE_URL.post(
-      "/get",
+      "/expenseManager/get",
       {},
       {
         headers: {

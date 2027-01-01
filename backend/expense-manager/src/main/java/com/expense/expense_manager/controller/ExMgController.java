@@ -9,6 +9,7 @@ import org.springframework.http.ResponseEntity;
 import org.springframework.security.core.context.SecurityContextHolder;
 import org.springframework.validation.annotation.Validated;
 import org.springframework.web.bind.annotation.*;
+import jakarta.annotation.PostConstruct;
 
 @RestController
 @Validated
@@ -17,6 +18,11 @@ public class ExMgController {
 
     @Autowired
     ExMgService service;
+
+    @PostConstruct
+    public void checkControllerLoaded() {
+        System.out.println("EXPENSE CONTROLLER LOADED");
+    }
 
     @PostMapping("/get")
     public ResponseEntity<?> getAllExpenses()
